@@ -1,0 +1,22 @@
+# Ignora archivos y carpetas generadas por Visual Studio
+bin/
+obj/
+.vs/
+.vscode/
+
+# Ignora archivos de usuario
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Ignora archivos de test
+TestResults/
+*.trx
+
+# Ignora archivos temporales
+*.tmp
+*.temp
+
+# Ignora dependencias
+packages/

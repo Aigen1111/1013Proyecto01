@@ -1,0 +1,12 @@
+[
+  {
+    "UserId": 1,
+    "IsActive": true,
+    "Points": 25
+  },
+  {
+    "UserId": 4,
+    "IsActive": true,
+    "Points": 0
+  }
+]
